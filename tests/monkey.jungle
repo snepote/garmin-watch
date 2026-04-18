@@ -1,0 +1,5 @@
+project.manifest = manifest.xml
+
+# Include both test sources and the main app source for access to DataModel, etc.
+base.sourcePath = source;../source
+base.resourcePath = ../resources

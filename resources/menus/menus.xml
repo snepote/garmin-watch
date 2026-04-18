@@ -1,0 +1,6 @@
+<menus>
+  <menu id="MainMenu" title="@Strings.AppName">
+    <menu-item id="item_1">@Strings.MenuItem1</menu-item>
+    <menu-item id="item_2">@Strings.MenuItem2</menu-item>
+  </menu>
+</menus>

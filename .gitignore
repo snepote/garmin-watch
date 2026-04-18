@@ -1,0 +1,22 @@
+# Build output
+build/
+bin/
+*.prg
+*.iq
+
+# Developer key — never commit
+developer_key.der
+*.der
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# Connect IQ SDK cache
+.connectiq/

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+  <iq:application entry="GarminWatchApp" id="a3421feed289106a538cb9547ab12095"
+                  launcherIcon="@Drawables.AppIcon"
+                  minSdkVersion="3.1.0"
+                  name="@Strings.AppName"
+                  type="watch-app">
+
+    <iq:products>
+      <iq:product id="fr970" />
+    </iq:products>
+
+    <iq:permissions />
+
+    <iq:languages>
+      <iq:language>eng</iq:language>
+    </iq:languages>
+
+  </iq:application>
+</iq:manifest>

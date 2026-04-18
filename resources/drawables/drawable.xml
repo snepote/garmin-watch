@@ -1,0 +1,4 @@
+<drawables>
+  <!-- Replace launcher_icon.png with your actual app icon -->
+  <bitmap id="AppIcon" filename="../bitmaps/launcher_icon.png" />
+</drawables>

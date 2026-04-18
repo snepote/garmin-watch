@@ -1,0 +1,12 @@
+project.manifest = manifest.xml
+
+# Base source and resource paths
+base.sourcePath = source
+base.resourcePath = resources
+
+# Exclude test annotations from production builds
+base.excludeAnnotations = test
+
+# Device-specific overrides (uncomment and customize as needed)
+# fr970.resourcePath = resources;resources-fr970
+# fenix7.resourcePath = resources;resources-fenix7
